@@ -13,7 +13,7 @@ Your history, settings, skills, plugins and MCP server logins stay the same for 
 Needs Node.js 22.13 or later, and Claude Code. Run:
 
 ```
-npm install -g acc-switch
+npm install -g @haroonhsa1234/acc-switch
 ```
 
 ## Set up
