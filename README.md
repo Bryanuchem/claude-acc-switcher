@@ -1,5 +1,7 @@
 # claude-acc
 
+[![npm](https://img.shields.io/npm/v/@haroonhsa1234/acc-switch)](https://www.npmjs.com/package/@haroonhsa1234/acc-switch)
+
 Switch between your own Claude Code accounts without logging in again.
 
 Unofficial: not made or endorsed by Anthropic.
