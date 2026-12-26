@@ -1,11 +1,24 @@
 {
-  "name": "claude-acc",
+  "name": "acc-switch",
   "version": "0.1.0",
   "description": "Switch between your own Claude Code accounts without logging in again",
   "type": "module",
-  "bin": { "claude-acc": "bin/claude-acc.js" },
-  "files": ["bin", "lib"],
-  "scripts": { "test": "node --test" },
-  "engines": { "node": ">=22.13" },
-  "private": true
+  "bin": {
+    "claude-acc": "bin/claude-acc.js"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haroonhsa007/claude-acc-switcher.git"
+  }
 }

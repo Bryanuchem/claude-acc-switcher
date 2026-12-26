@@ -2,16 +2,18 @@
 
 Switch between your own Claude Code accounts without logging in again.
 
+Unofficial: not made or endorsed by Anthropic.
+
 A switch is global: new sessions in any terminal, VS Code or Cursor use the account you chose. On
 macOS, the Claude desktop app switches too.
 Your history, settings, skills, plugins and MCP server logins stay the same for every account.
 
 ## Install
 
-Needs Node.js 22.13 or later, and Claude Code. In this folder, run:
+Needs Node.js 22.13 or later, and Claude Code. Run:
 
 ```
-npm link
+npm install -g acc-switch
 ```
 
 ## Set up
