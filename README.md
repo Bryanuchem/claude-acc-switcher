@@ -68,3 +68,7 @@ npm test
 ```
 
 The tests use made-up logins and never touch your real one.
+
+## ChatGPT / Codex context bridge (fork experiment)
+
+Use native account switching and a local, explicitly selected context pack instead of copying OpenAI credentials. See [the context bridge guide](docs/context-bridge.md).

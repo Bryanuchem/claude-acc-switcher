@@ -1,10 +1,11 @@
 {
-  "name": "@haroonhsa1234/acc-switch",
+  "name": "@bryanuchem/context-bridge-dev",
   "version": "0.1.0",
   "description": "Switch between your own Claude Code accounts without logging in again",
   "type": "module",
   "bin": {
-    "claude-acc": "bin/claude-acc.js"
+    "claude-acc": "bin/claude-acc.js",
+    "context-bridge": "bin/context-bridge.js"
   },
   "files": [
     "bin",
@@ -19,9 +20,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Haroonhsa007/claude-acc-switcher.git"
+    "url": "git+https://github.com/Bryanuchem/claude-acc-switcher.git"
   },
-  "publishConfig": {
-    "access": "public"
-  }
+  "private": true
 }
