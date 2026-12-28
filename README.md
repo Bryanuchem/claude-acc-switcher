@@ -68,3 +68,7 @@ npm test
 ```
 
 The tests use made-up logins and never touch your real one.
+
+## Optional portable project context
+
+For handoffs between your own AI coding tools or accounts, the separate `context-bridge` command creates a reviewable Markdown brief from explicitly selected notes or ChatGPT conversation exports. It does not access credentials or change the existing account-switching behavior. See [the context bridge guide](docs/context-bridge.md).
