@@ -2,6 +2,10 @@
 
 ChatGPT already supports manually switching between two signed-in accounts. Its server-side conversations, memory, subscriptions and settings are account-specific. This tool does **not** move chats into another sidebar, synchronize saved memory, copy authentication credentials, automate account switching, or pool allowances. It is a local helper for portable, user-selected project context.
 
+## Prefer native shared projects where possible
+
+Plus users can share projects using invite-only access. For two accounts you own, invite the second account by its exact verified email to a project containing only information you intend to share. Both accounts can reference chats, files and instructions inside that project. Shared projects use project-only memory; they do not share personal memories, other projects, subscriptions, or account settings. A collaborator can see and download shared project content, and chat collaboration is by branching, not synchronous co-editing. The context bridge is useful for standalone conversations, local Codex projects, and moving a curated brief into a shared project. Avoid public sharing links for private project data.
+
 ## Workflow
 
 1. Use the official ChatGPT account menu to switch between your own accounts.
@@ -33,6 +37,7 @@ Multiple files/IDs are allowed. The pack contains visible user/assistant text fr
 - https://help.openai.com/en/articles/9106926-transfer-exported-conversations-between-chatgpt-accounts
 - https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data
 - https://developers.openai.com/codex/auth
+- https://help.openai.com/en/articles/10169521-projects-in-chatgpt
 
 ## Verification
 
